@@ -1,0 +1,6 @@
+{
+  "name": "Quickogg",
+  "description": "Order fresh food on the Raxaul to Patna bus route with Cash on Delivery",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
